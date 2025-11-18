@@ -1,0 +1,168 @@
+.home {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15%;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1300px;
+}
+
+.card {
+  border: 2px solid rgb(78, 78, 90);
+  padding: 1rem;
+  border-radius: 10px;
+  background: linear-gradient(to bottom, rgb(79, 194, 194), rgb(170, 165, 165));
+  box-shadow: 0 0 7px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card img {
+  width: 100%;
+  max-width: 220px;
+  object-fit: cover;
+  border-radius: 5px;
+  filter: drop-shadow(6px 4px 2px rgba(0, 0, 0, 0.3));
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.07);
+}
+
+.card h5 {
+  font-size: 1.2rem;
+  color: rgb(9, 94, 96);
+  text-align: center;
+  text-shadow: 0 2px 3px rgba(96, 144, 153, 0.8);
+}
+
+.card p {
+  font-size: 1rem;
+  color: rgb(73, 73, 179);
+  text-align: center;
+}
+
+.addBasket {
+  padding: 0.5rem 1rem;
+  width: 140px;
+  border: none;
+  border-radius: 5px;
+  background: rgb(36, 124, 76);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in;
+}
+
+.addBasket:hover {
+  background: rgb(19, 253, 19);
+  transform: scale(1.06);
+  color: #000;
+}
+
+@media screen and (max-width: 768px) {
+  .home {
+    margin-top: 2rem;
+  }
+
+  .products {
+    gap: 1rem;
+  }
+
+  .card {
+    padding: 0.8rem;
+  }
+
+  .card h5 {
+    font-size: 1rem;
+  }
+
+  .card p {
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .products {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.5rem;
+  }
+
+  .card {
+    gap: 0.5rem;
+  }
+
+  .card img {
+    max-width: 160px;
+  }
+}
+
+.basket{
+    position: absolute;
+    top: 15%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 50%;
+}
+
+.bi-cart-check{
+    font-size: 32px;
+    color: blue;
+    z-index: 1;
+}
+
+.basketContext{
+    width: 400px;
+    height: 500px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background:linear-gradient(to bottom, rgb(150, 150, 192),rgb(101, 128, 140));
+    position: absolute;
+    top: 120%;
+    z-index: 1;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bi-box-arrow-left{
+    font-size: 30px;
+    color: rgb(61, 61, 216);
+}
+
+.basketItem{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 2px solid black;
+    margin-top: 10px;
+    padding: 15px;
+}
+
+.delete,.delProduct{
+    padding: 6px;
+    border: none;
+    color: #fff;
+    background-color: red;
+}
+

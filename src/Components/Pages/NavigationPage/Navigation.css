@@ -1,0 +1,116 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(180, 224, 224);
+}
+
+.bi-justify{
+    font-size: 30px;
+    color: rgba(6, 13, 74, 0.666);
+    display: none;
+}
+
+nav{
+    width: 100%;
+    height: 80px;
+    border-radius: 4px;
+    border-bottom: 2px solid rgb(44, 67, 67);
+    background: linear-gradient(45deg, rgb(83, 119, 119),rgb(71, 163, 163));
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 0 20px 4px;
+}
+
+nav a{
+    position: relative;
+    text-decoration: none;
+    color: rgba(11, 26, 158, 0.666);
+    font-size: 22px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover{
+    transform: scale(1.10);
+    color: rgb(7, 7, 112);
+}
+
+nav a::before{
+    position: absolute;
+    content: '';
+    width: 0;
+    height: 4px;
+    background-color: rgba(23, 23, 167, 0.666);
+    left: 0;
+    bottom: -22px;
+}
+
+nav a:hover::before{
+    width: 100%;
+}
+
+.logo{
+    width: 100px;
+    height: 60px;
+    background-image: url('https://avatars.mds.yandex.net/i?id=2edd67391ecc48308ed5cea7a921e27cb6bf6fd8-3085767-images-thumbs&ref=rim&n=33&w=250&h=250');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+@media screen and (max-width:700px) {
+
+    nav a{
+        display: none;
+    }
+
+    .bi-justify{
+        display: block;
+    }
+}
+
+.justifyItems{
+    height: 88vh;
+    width: 100%;
+    background-color: rgb(251, 251, 251);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    a{
+        text-decoration: none;
+        font-size: 22px;
+        color: blue;
+        position: relative;
+        top: 120px;
+    }
+
+    a::before{
+        position: absolute;
+        content: '';
+        width: 0;
+        height: 2px;
+        background-color: blue;
+        bottom: 0;
+        transition: all 0.3s ease;
+    }
+
+    a:hover::before{
+        width: 100%;
+    }
+}
+
+.exitBtn{
+    margin-left: 80%;
+    margin-top: 30px;
+}
+
+.bi-x-square{
+    font-size: 30px;
+    color: blue;
+}

@@ -1,0 +1,82 @@
+.users {
+  width: 95%;
+  margin: 20px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.users h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+.tableWrapper {
+  overflow-x: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.usersTable {
+  width: 100%;
+  min-width: 800px; 
+  border-collapse: collapse;
+}
+
+.usersTable th, .usersTable td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.usersTable thead {
+  background-color: #1e90ff;
+  color: white;
+  text-transform: uppercase;
+}
+
+.usersTable tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+.usersTable tbody tr:hover {
+  background-color: #cce7ff;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.delete {
+  padding: 6px 12px;
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delete:hover {
+  background-color: #d9363e;
+}
+
+
+@media (max-width: 768px) {
+  .usersTable th, .usersTable td {
+    padding: 8px 10px;
+  }
+
+  .avatar {
+    width: 40px;
+    height: 40px;
+  }
+
+  .delete {
+    padding: 4px 8px;
+  }
+
+}

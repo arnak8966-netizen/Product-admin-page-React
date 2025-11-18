@@ -1,0 +1,44 @@
+.signup{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.signupForm{
+    width: 350px;
+    height: 400px;
+    border: 2px solid rgb(12, 12, 103);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    background: linear-gradient(45deg, rgb(64, 64, 167),rgb(196, 183, 183));
+}
+
+#name,#email,#password{
+    padding: 9px;
+    width: 240px;
+    font-size: 15px;
+    background: linear-gradient(to right, rgb(41, 41, 85), rgb(0, 13, 55));
+    outline-color: blue;
+    border: 2px solid rgb(23, 23, 144);
+    color: white;
+}
+
+.submit{
+    width: 140px;
+    padding: 10px;
+    border: none;
+    background-color: rgb(9, 9, 79);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.submit:hover{
+    transform: scale(1.07);
+    background-color: blue;
+}
